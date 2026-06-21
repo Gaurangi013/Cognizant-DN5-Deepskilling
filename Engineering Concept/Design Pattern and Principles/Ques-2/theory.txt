@@ -1,0 +1,19 @@
+Big O Notation
+
+Big O notation describes how the execution time of an algorithm grows as the input size increases.
+
+Examples:
+
+O(1) → Constant Time
+O(log n) → Logarithmic Time
+O(n) → Linear Time
+O(n²) → Quadratic Time
+Search Operation Cases
+Linear Search
+Best Case: O(1) (element found at first position)
+Average Case: O(n)
+Worst Case: O(n) (element at last position or not found)
+Binary Search
+Best Case: O(1) (middle element is target)
+Average Case: O(log n)
+Worst Case: O(log n)
