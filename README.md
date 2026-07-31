@@ -1,47 +1,105 @@
-Cognizant-DN5-DeepSkilling
-Week 1 - Engineering Concepts
-Overview
-This repository contains the hands-on exercises and implementations completed as part of Week 1 – Engineering Concepts of the Cognizant DN 5.0 Deep Skilling Program.
+# 🚀 Cognizant Digital Nurture 5.0 – Java Full Stack Engineer (FSE) Deep Skilling
 
-The objective of this week is to build a strong foundation in software engineering concepts through Design Patterns, SOLID Principles, and Data Structures & Algorithms.
+> A collection of hands-on exercises, implementations, and mini-projects completed during the **Cognizant Digital Nurture 5.0 (DN 5.0) Java Full Stack Engineer Deep Skilling Program**.
 
-Topics Covered
-1. Design Patterns and Principles
-The following design principles and patterns are implemented:
+# 📖 Overview
 
-SOLID Principles
-Single Responsibility Principle (SRP)
-Open/Closed Principle (OCP)
-Liskov Substitution Principle (LSP)
-Interface Segregation Principle (ISP)
-Dependency Inversion Principle (DIP)
-Design Patterns
-Singleton Pattern
-Factory Method Pattern
-Builder Pattern
-Adapter Pattern
-Decorator Pattern
-Proxy Pattern
-Observer Pattern
-Strategy Pattern
-Command Pattern
-MVC Pattern
-Dependency Injection
-2. Data Structures and Algorithms
-The following concepts and exercises are covered:
+This repository contains all the practical exercises, implementations, and concepts covered during the **Cognizant Digital Nurture 5.0 Java FSE Deep Skilling Program**.
 
-Algorithm Analysis
-Time Complexity
-Space Complexity
-Big O Notation
-Arrays
-Linked Lists
-Linear Search
-Binary Search
-Bubble Sort
-Quick Sort
-Recursive Algorithms
-Folder Structure
+The goal of this repository is to strengthen software engineering fundamentals through:
+
+- Software Design Principles
+- Design Patterns
+- Data Structures & Algorithms
+- Spring Framework
+- Spring Boot
+- Maven
+- Spring Data JPA
+- Hibernate
+- MySQL
+
+Each exercise demonstrates industry-standard coding practices and focuses on writing scalable, maintainable, and reusable applications.
+
+---
+
+# 📑 Table of Contents
+
+- Week 1 – Engineering Concepts
+- Week 3 – Spring Core, Maven & Spring Data JPA
+- Technologies Used
+- Project Structure
+- Learning Outcomes
+- Author
+
+---
+
+# 📚 Week 1 – Engineering Concepts
+
+## Design Principles
+
+Implemented all five SOLID Principles:
+
+- ✅ Single Responsibility Principle (SRP)
+- ✅ Open/Closed Principle (OCP)
+- ✅ Liskov Substitution Principle (LSP)
+- ✅ Interface Segregation Principle (ISP)
+- ✅ Dependency Inversion Principle (DIP)
+
+---
+
+## Design Patterns
+
+Implemented the following GoF Design Patterns:
+
+- Singleton Pattern
+- Factory Method Pattern
+- Builder Pattern
+- Adapter Pattern
+- Decorator Pattern
+- Proxy Pattern
+- Observer Pattern
+- Strategy Pattern
+- Command Pattern
+- MVC Pattern
+- Dependency Injection
+
+---
+
+## Data Structures & Algorithms
+
+Implemented and analyzed:
+
+### Algorithm Analysis
+
+- Time Complexity
+- Space Complexity
+- Big-O Notation
+
+### Data Structures
+
+- Arrays
+- Linked Lists
+
+### Searching Algorithms
+
+- Linear Search
+- Binary Search
+
+### Sorting Algorithms
+
+- Bubble Sort
+- Quick Sort
+
+### Recursion
+
+- Recursive Algorithms
+- Recursive Problem Solving
+
+---
+
+## Week 1 Folder Structure
+
+```text
 Week-1-Engineering-Concepts
 │
 ├── Design-Patterns-and-Principles
@@ -65,156 +123,184 @@ Week-1-Engineering-Concepts
     ├── Exercise-5-TaskManagement
     ├── Exercise-6-LibraryManagement
     └── Exercise-7-FinancialForecasting
-
-# Week 3 – Spring Core, Maven & Spring Data JPA
-
-## Overview
-
-This repository contains all Week 3 hands-on exercises from the Cognizant Digital Nurture 4.0 program. It focuses on Spring Core concepts, Dependency Injection, Maven configuration, and Spring Data JPA with MySQL integration.
+```
 
 ---
 
-## Project Structure
+# 🌱 Week 3 – Spring Core, Maven & Spring Data JPA
 
+## Topics Covered
 
-Week-3-spring-core-maven
+### Spring Core
+
+- Spring IoC Container
+- Dependency Injection
+- Bean Configuration
+- XML Configuration
+- Setter Injection
+
+### Maven
+
+- Maven Project Structure
+- Dependency Management
+- Maven Compiler Plugin
+- pom.xml Configuration
+
+### Spring Data JPA
+
+- Entity Mapping
+- Repository Layer
+- Service Layer
+- CRUD Operations
+- MySQL Integration
+
+### JPA & Hibernate
+
+- JPA Specification
+- Hibernate ORM
+- Spring Data JPA
+- Repository Pattern
+
+---
+
+# 📂 Week 3 Folder Structure
+
+```text
+Week-3-Spring-Core-Maven
 │
 ├── Maven-IoC-DI
-│   └── IoC and Dependency Injection concepts
+│   ├── IoC and Dependency Injection
+│   ├── JPA vs Hibernate vs Spring Data JPA
+│   └── Spring Data JPA Quick Example
 │
-├── Difference between JPA, Hibernate and Spring Data JPA
-│   └── Theory and comparison notes
+├── Spring-Basics
+│   ├── Exercise-1 Basic Spring Application
+│   ├── Exercise-2 Dependency Injection
+│   └── Exercise-4 Maven Configuration
 │
-├── Spring Data JPA - Quick Example
-│   ├── application.properties
-│   ├── Country Entity
-│   ├── Repository
-│   ├── Service
-│   ├── Main Class
-│   └── pom.xml
-│
-└── Spring-Basics
-    │
-    ├── Exercise 1 Configuring a Basic Spring Application
-    │   ├── applicationContext.xml
-    │   ├── BookRepository.java
-    │   ├── BookService.java
-    │   ├── MainApp.java
-    │   └── pom.xml
-    │
-    ├── Exercise 2 Implementing Dependency Injection
-    │   ├── applicationContext.xml
-    │   ├── BookRepository.java
-    │   ├── BookService.java
-    │   └── LibraryManagementApplication.java
-    │
-    └── Exercise 4 Creating and Configuring a Maven Project
-        └── pom.xml
-        
-         week3-spring-core-maven
-HEAD
+├── application.properties
+├── pom.xml
+├── Entity
+├── Repository
+├── Service
+└── Main Class
+```
 
-Learning Outcomes
-By completing these exercises, I gained practical experience in:
+---
 
-Applying SOLID principles in software design.
-Implementing commonly used design patterns.
-Understanding algorithm efficiency using Big O notation.
-Working with arrays and linked lists.
-Implementing searching and sorting algorithms.
-Analyzing time and space complexity.
-Building scalable and maintainable Java applications.
-Learning Objectives
-This week covers the following concepts:
+# 🛠 Hands-on Exercises
 
-Spring Core
-Inversion of Control (IoC)
-Dependency Injection (DI)
-Bean creation and wiring
-XML-based configuration
-Maven
-Maven project setup
-Dependency management using pom.xml
-Maven Compiler Plugin configuration
-Spring Data JPA
-Entity creation and mapping
-Repository pattern using JpaRepository
-Service layer implementation
-MySQL database integration
-CRUD operations using Spring Data JPA
-JPA and Hibernate
-Understanding JPA Specification
-Hibernate ORM implementation
-Spring Data JPA abstraction over Hibernate
-Hands-on Exercises
-Exercise 1 – Configuring a Basic Spring Application
-Created a Maven project
-Configured applicationContext.xml
-Defined BookService and BookRepository beans
-Used Spring IoC Container
-Exercise 2 – Implementing Dependency Injection
-Implemented Setter Dependency Injection
-Wired BookRepository into BookService
-Verified dependency injection using Spring Container
-Exercise 4 – Creating and Configuring a Maven Project
-Created Maven project structure
-Added Spring Context, Spring AOP and Spring WebMVC dependencies
-Configured Maven Compiler Plugin for Java 1.8
-Spring Data JPA – Quick Example
-Created Spring Boot project using Spring Initializr
-Configured MySQL database
-Created Entity, Repository, Service and Main class
-Retrieved records using Spring Data JPA
-Difference between JPA, Hibernate and Spring Data JPA
-JPA is a Specification
-Hibernate is an ORM Framework implementing JPA
-Spring Data JPA simplifies Hibernate by reducing boilerplate code week3-spring-core-maven
-Technologies Used
-HEAD
+## Spring Core
 
-Java
-VS Code / IntelliJ IDEA
-Git & GitHub
-Java
-Spring Framework
-Spring Boot
-Spring Data JPA
-Hibernate ORM
-Maven
-MySQL
-Eclipse IDE / IntelliJ IDEA
-Architecture Flow
+- Configured Spring IoC Container
+- Defined Beans using XML
+- Implemented Dependency Injection
+- Managed Bean Lifecycle
+
+## Maven
+
+- Created Maven Projects
+- Added Spring Dependencies
+- Configured Compiler Plugin
+- Managed External Libraries
+
+## Spring Data JPA
+
+- Created Entity Classes
+- Implemented Repository Layer
+- Developed Service Layer
+- Connected MySQL Database
+- Performed CRUD Operations
+
+---
+
+# 🏗 Architecture Flow
+
+```text
 Java Application
-        │
-        ▼
+       │
+       ▼
 Spring IoC Container
-        │
-        ▼
+       │
+       ▼
 Dependency Injection
-        │
-        ▼
+       │
+       ▼
 Spring Data JPA
-        │
-        ▼
+       │
+       ▼
 Hibernate ORM
-        │
-        ▼
+       │
+       ▼
 MySQL Database
-Outcome
-After completing Week 3, I am able to:
+```
 
-Develop applications using Spring Core
-Implement IoC and Dependency Injection
-Configure Maven projects
-Perform CRUD operations using Spring Data JPA
-Integrate Spring Boot with MySQL
-Understand the relationship between JPA, Hibernate and Spring Data JPA week3-spring-core-maven
-Author
-HEAD Gaurangi Gaur
+---
 
-DN 5.0 – Java FSE Deep Skilling Program
+# 💻 Technologies Used
 
-GAURANGI Gaur
+- Java
+- Spring Framework
+- Spring Boot
+- Spring Data JPA
+- Hibernate ORM
+- Maven
+- MySQL
+- Git
+- GitHub
+- VS Code
+- IntelliJ IDEA
+- Eclipse IDE
 
-Cognizant Digital Nurture 4.0 – Deep Skilling Program
+---
+
+# 🎯 Learning Outcomes
+
+After completing these exercises, I gained practical experience in:
+
+- Applying SOLID Principles
+- Implementing GoF Design Patterns
+- Writing maintainable Java applications
+- Understanding Algorithm Analysis
+- Working with Arrays and Linked Lists
+- Implementing Searching Algorithms
+- Implementing Sorting Algorithms
+- Understanding Big-O Complexity
+- Using Spring IoC Container
+- Implementing Dependency Injection
+- Building Maven Projects
+- Creating REST-ready Spring Applications
+- Performing CRUD operations using Spring Data JPA
+- Integrating MySQL with Spring Boot
+- Understanding JPA, Hibernate, and Spring Data JPA architecture
+
+---
+
+# 🚀 Future Enhancements
+
+- Spring MVC
+- Spring REST APIs
+- Spring Security
+- JWT Authentication
+- Microservices
+- Docker
+- Kubernetes
+- CI/CD Pipelines
+- Cloud Deployment (AWS/Azure)
+
+---
+
+# 👩‍💻 Author
+
+## **Gaurangi Gaur**
+
+**Java Full Stack Engineer (FSE) Trainee**
+
+Cognizant Digital Nurture 5.0 – Deep Skilling Program
+
+📌 Passionate about Java, Spring Boot, Full Stack Development, and Software Engineering.
+
+---
+
+⭐ **If you found this repository useful, consider giving it a Star!**
 
